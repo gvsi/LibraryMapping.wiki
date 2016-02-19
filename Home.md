@@ -1,1 +1,1 @@
-Welcome to the LibraryMapping wiki!
+Welcome to the LibraryMapping wiki! :smile: 
